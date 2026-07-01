@@ -1,0 +1,94 @@
+Lead Id,First Name,Last Name,Email,Phone,Created Date,Lead Source,Segment,Owner,Deal Stage,Estimated Value,Building Type,Street,City,PLZ,Year Built,Living Area (m2),Heating,Annual Energy (kWh)
+L-1001,Cornelia,Krause,cornelia.krause@yahoo.de,0150 649 1609,08.06.24,Hausmesse,EFH,T. Vogel,Abschluss,12500 EUR,1-Fam-Haus,Lindenweg 2,Ingolstadt,85049,1949,"192,0",gas,33446
+L-1002,Markus,Hoffmann,markus.hoffmann@t-online.de,01567205406,07.10.2024,Kooperation,Single Family,Sandra Berger,gewonnen,ca. 7500,Einfamilienhaus,Feldweg 41,Würzburg,97070,1921,175 qm,Oel,39.835
+L-1003,Leon,König,leon.koenig@web.de,01524671166,11.05.2025,Adwords,privat,Julia Winkler,Lead,7.500 €,DHH,Lindenweg 125,Dachau,85221,unbekannt,"195,0",Fernwärme,24921
+ L-1004 ,Philipp,Roth,philipp.roth@yahoo.de,+49 150 7172365,21.01.25,Partner,EFH,P. Keller,Qual.,9.500,1-Fam-Haus,Talstraße 98,Leipzig,4103,ca. 1978,137 m2, Oel,31236
+L-1005,Birgit,Wolf,birgit.wolf@t-online.de,+49 155 2329306,45683,Meta,Einfamilienhaus,Julia Winkler,new,€4500,Doppelhaushaelfte,Gartenstr. 68,Regensburg,93047,53,234 m2,GAS,39148
+L-1006,Emilia,Wagner, emilia.wagner@web.de ,01678589762,2025-03-14,-,privat,P. Keller,Qualifiziert,ca. 9000,Single Family Home,Ringstr. 63,Ulm,89073,03,237,Fernwaerme,33441 EUR
+L-1007,Leon,Frank,leon.frank@gmx.de,+49 160 2475887,15.08.2024,Trade Fair ,MFH,Julia Winkler,Erstkontakt,9000 EUR,Multi Family,Birkenweg 131,Ulm,89073,1900,"478,0",Öl,133.458
+L-1008,Jung,Christian,christian.jung@yahoo.de,01602256248,13.01.25,website,Mehrfamilienhaus,Markus Lang,gewonnen,€6000,Mehrfamilienhaus,Bergstraße 172,Ingolstadt,85049,1903,313,Luft-Wärmepumpe,"21,034"
+L-1009,Ulrike,Schulze,ulrike.schulze@t-online.de,01647614352,2024-05-16,FB,privat,P. Keller,Closed Won,6.500,1-Fam-Haus,Birkenweg 112,Frankfurt,60311,1936,164,NSP,33.456
+L-1010,Felix,Huber,felix.huber@outlook.de,01648259703,14. 07. 2024,FB,MFH,T. Vogel,Qualifiziert,EUR 12.500,MFH,Schulstraße 158,Starnberg,82319,ca. 1903,603,Gas,116078 EUR
+L-1011,Ralf,Maier,-,01557108064,02/02/2025,Fair,MFH,Markus Lang,Closed Won,"12.000,00 €",Multi Family,Bahnhofstraße 6,Regensburg,93047,ca. 2004,343m²,gas ,50.901
+L-1012,Dominik,Dr. Friedrich,dominik.friedrich@web.de,0175 449 8120,45438,google_ads ,Multi-Family,T. Vogel,Qualifiziert,7 500,Multi Family,Ringstr. 137,Freising,85354,1902,552, Gas,"107,364"
+L-1013,Ben,Hartmann,ben.hartmann@yahoo.de,01575708594,30/06/2024,SEA,Single Family,P. Keller,Angebot,9 000,Einfamilienhaus,Gartenstr. 150,Leipzig,4103,1966,156 qm,gas,25350
+L-1014,Heike,Krüger,heike.krueger@t-online.de,+49 154 4061421,22.05.2025,SEA,Wohnungseigentümergemeinschaft,Julia Winkler,Proposal Sent,EUR 4.500,Eigentumswohnung,Wiesenweg 3,Nürnberg,90402,1916,61 m2,Gasheizung,12151
+L-1015,Sebastian,Walter, sebastian.walter@outlook.de ,01722738356,2024-07-24,Kooperation,EFH,C. Roth,Won,EUR 7.500,RH,Lindenweg  59,Freising,85354,1973,208 m2,Ölheizung,44034
+L-1016,Gabriele,Lehmann,gabriele.lehmann@outlook.de,0150 427 3373,24. 01. 2024,Instagram,Einfamilienhaus,C. Roth,Qualifiziert,EUR 7.500,Einfamilienhaus,Industriestraße 105,Ulm,89073,ca. 1901,156 m2,FW,"23,213"
+L-1017,Julia,Schmid,julia.schmid@outlook.de,+49 152 9867233,2024-10-01,Instagram,privat,P. Keller,Lost,0,1-Fam-Haus,Birkenweg 57,Dresden,1067,,190,Pellets,22.914
+L-1018,Lukas,Schwarz,lukas.schwarz@t-online.de,+49 160 6611540,13. Juni 2024,Empfehlung,Single Family,Julia Winkler,Gewonnen,4 500,EFH,Schulstraße 88,Jena,7743,1995,191 m2,tbd,8939 EUR
+L-1019,Claudia,Zimmermann,claudia.zimmermann@web.de,01555854796,08.02.2024,Partner,EFH,Julia Winkler,Closed Lost,0,Doppelhaushälfte,Bergstraße 178,München,80331,ca. 1910,"229,0",Strom (Nachtspeicher),48 823
+L-1020,Ulrike,Winkler,ulrike.winkler@outlook.de,0163-9643970,03.03.2027,-,Single Family,C. Roth,Qualifiziert,ca. 6500,EFH,Wiesenweg  159,Freising,85354,82,"111,0",oel,23021
+L-1021,Anna,Kaiser,anna.kaiser@web.de,+49 165 6919358,01/15/2024,google_ads,Single Family,T. Vogel,Wiedervorlage,EUR 9.000,Einfamilienhaus,Industriestraße 169,Freising,85354,1956,218 m2,gas,"37,692"
+L-1022,Tobias,Lehmann,tobias.lehmann@t-online.de,0169-1812657,10.03.2025,Kooperation,Single Family,Markus Lang,Contacted,ca. 6000,RH,Industriestraße  125,Starnberg,82319,2003,102 m2,tbd,15 106
+L-1023,Frank,Schulz,frank.schulz@yahoo.de,k.A.,25.03.2024,Organic,EFH,Markus Lang,Proposal Sent,15000 EUR,RH,Mozartweg 1,Garmisch-Partenkirchen,82467,62,1.500,FW,22.435
+L-1024,Gabriele,Köhler,gabriele.koehler@gmail.com,01599315305,21/04/2024,Organic,privat,Julia Winkler,Lost,,Doppelhaus,Feldweg 103,Ulm,89073,1994,"224,0",gas ,34 832
+L-1025,Renate,Fuchs,renate.fuchs@web.de,01596204080,"Jan 31, 2024",FB,EFH,Markus Lang,Qual.,8.000,1-Fam-Haus,Sonnenallee 39,Dresden,1067,1953,221m²,Wärmepumpe,"13,127"
+L-1026,Renate,Schwarz,renate.schwarz@t-online.de,0176-9963236,22/02/2024,Meta,Single Family,Sandra Berger,Contacted,9.500,1-Fam-Haus,Hauptstr. 49,Garmisch-Partenkirchen,82467,66,217 m2,Fernwärme,27581 EUR
+L-1027,Florian,Schneider,florian.schneider@outlook.de,0177 999 5510,2024-02-06,Sonstiges,Single Family,T. Vogel,Closed Lost,,Doppelhaushälfte,Hauptstr. 108,Leipzig,4103,2012,184 m2,Holz/Pellets,19743 EUR
+L-1028,Jan,Jung,jan.jung@t-online.de,01782652349,21. Dezember 2024,Website,Single Family,Markus Lang,Erstkontakt,-1500,EFH,Sonnenallee 20,Chemnitz,9111,61,152,Gas ,26.281
+L-1029,Julia,Koch,julia.koch@yahoo.de,01549469337,"Jul 31, 2024",SEA,Single Family,T. Vogel,Qualifiziert,15 000,1-Fam-Haus,Ringstr. 131,Chemnitz,9111,52,136 qm, GAS,"24,766"
+L-1030,Karin,Fischer,karin.fischer@t-online.de,0164 592 5519,45713,Messe,Multi-Family,Julia Winkler,Lost,ca. 5000,Multi Family,Lindenweg 100,Ingolstadt,85049,,257,Ölheizung,50.680
+L-1031,Sabine,Becker,sabine.becker@yahoo.de,0177-2634498,09. 12. 2024,Web,Wohnungseigentümergemeinschaft,C. Roth,Lead,9.500,Wohnung,Sonnenallee 174,München,80331,1850,117 qm,Gas,16930
+L-1032,Ulrike,Lange,ulrike.lange@outlook.de,0151 156 4882,12. August 2024,GoogleAds,Single Family,Markus Lang,Qualified,€4500,Reihen-Mittelhaus,Lindenweg 21,Frankfurt,60311,1986,95 qm,Gasheizung,14.250
+L-1033,Philipp,Hahn,philipp.hahn@gmx.de,+49 157 3690832,17.08.24,Google,EFH,Markus Lang,Qual.,€6500,1-Fam-Haus,Kirchgasse 173,Regensburg,93047,1988,193 m2,gas,30.880
+L-1034,Stefan,Frank,stefan.frank@yahoo.de,0176 756 7199,17. Januar 2024,Instagram,privat,Sandra Berger,Qualifiziert,EUR 6.000,EFH,Schulstraße 130,Chemnitz,9111,1928,129 qm,wärmepumpe,8256
+L-1035,Monika,Zimmermann,monika.zimmermann@t-online.de,01761102999,22.04.2024, Trade Fair,privat,Markus Lang,Angebot,"7,500",Einfamilienhaus,Gartenstr. 46,Augsburg,86150,1963,108,FW,13 630
+L-1036,Ulrike,Scholz,ulrike.scholz@t-online.de,01586203664,27. Februar 2024,website,Single Family,C. Roth,Abschluss,"4.500,00 €",1-Fam-Haus,Kirchgasse 62,München,80331,k.A.,"171,0",Öl-Zentral,37 210
+L-1037,Susanne,Keller,Susanne.Keller@web.de,+49 176 5576105,2024-11-30, website,privat,C. Roth,pausiert,4500,Einfamilienhaus,Goethestr. 92,Chemnitz,9111,1972,179 m2,WP,8843 EUR
+L-1038,Emilia,KrÃ¼ger,emilia.krueger@web.de,01654846056,28. 09. 2024,google_ads,Einfamilienhaus,T. Vogel,Proposal Sent,8000 EUR,1-Fam-Haus,Am Anger 157,Starnberg,82319,57,122,Gasheizung,21899
+L-1039,Alexander,Fuchs,alexander.fuchs@t-online.de,01795797352,2025-04-11,Empfehlung,Eigentümergem.,Julia Winkler,Closed Won,12.000,Eigentumswohnung,Wiesenweg 124,Dachau,85221,1996,76,Erdgas,11803
+L-1040,Tobias,Schulze,tobias.schulze@gmx.de,01526693495,08. 03. 2024,Empfehlung,MFH,P. Keller,Closed Won,"5.000,00 €",Mehrfamilienhaus,Kirchgasse 106,Stuttgart,70173,1995,437,Fernwaerme,51435
+L-1041,Oliver,Wolf,oliver.wolf@t-online.de,k.A.,02/01/2024,OBI,Single Family,C. Roth,Proposal Sent,€6000,1-Fam-Haus,Lindenweg 130,Chemnitz,9111,12,"105,0",Fernwaerme,"15,718"
+L-1042,Emilia,Braun,emilia.braun@gmail.com,01552415376,04/29/2025,Fair,privat,P. Keller,Qual.,"7,500",RH,Wiesenweg 151,Garmisch-Partenkirchen,82467,1948,143,wärmepumpe,8895
+L-1043,Florian,Vogel,florian.vogel@web.de,+49 153 1638957,2024-02-09,Referral,EFH,C. Roth,Qualifiziert,"15.000,00 €",Single Family Home,Kirchgasse  81,Erfurt,99084,1931,"189,0",Luft-Wärmepumpe,11586
+L-1044,Heike,Fischer,heike.fischer@web.de,+49 162 6247527,20.10.2024,OBI,privat,P. Keller,Qualifiziert,8.000,1-Fam-Haus,Feldweg 86,Ingolstadt,85049,1926,114,FW,16747
+L-1045,Anna,Meyer, anna.meyer@t-online.de ,01683255125,28/04/2024,OBI,privat,Sandra Berger,Won,ca. 15000,Reihenhaus,Goethestr. 176,Rosenheim,83022,1908,"220,0",Waermepumpe,15928
+L-1046,Maximilian,Koch,maximilian.koch@gmail.com,0153 916 5014,14.03.2024,SEA,Multi-Family,Sandra Berger,Angebot,ca. 6000,Multi Family,Gartenstr. 158,Ulm,89073,1911,259,Pellet,37762
+L-1047,Martina,Schmidt,martina.schmidt@outlook.de,01649371566,"Oct 02, 2024",facebook ads,Einfamilienhaus,Markus Lang,pausiert,6.000,Single Family Home,Ringstr. 107,Erfurt,99084,1921,225,Gas-Brennwert,"44,708"
+L-1048,Michael,Wolf,michael.wolf@gmx.de,01744938564,2025-04-14,Fair,EFH,Julia Winkler,Qual.,5000,EFH,Industriestraße 121,Starnberg,82319,01,"170,0",FW,"20,451"
+L-1049,Christian,Herrmann,Christian.Herrmann@web.de,0176 974 9180,29.02.2024,facebook ads,privat,P. Keller,Angebot versendet,12.000,Doppelhaushaelfte,Lindenweg 114,Stuttgart,70173,1992,230,?,48898 EUR
+L-1050,Paul,Schulz,paul.schulz@t-online.de,+49 167 1157026,29.08.2024,Google,Einfamilienhaus,Julia Winkler,Neu,15000,Single Family Home,Ringstr. 18,Augsburg,86150,2002,136,Ölheizung,"26,928"
+L-1051,Stefan,Schmidt,stefan.schmidt@yahoo.de,,12/06/2024,,EFH,Markus Lang,Closed Lost,0,EFH,Marktplatz 166,Erfurt,99084,1920,200 qm,Fernwaerme,"27,120"
+L-1052,Susanne,Schneider,susanne.schneider@web.de,0169-5693293,05.10.24,Adwords,privat,Sandra Berger,Angebot,7500 EUR,1-Fam-Haus,Gartenstr.  79,Jena,7743,1983,181m²,k.A.,30245
+L-1053,Monika,Schröder,Monika.Schröder@gmx.de,01535982095,25.04.2025,Adwords,privat,Julia Winkler,Qual.,€15000,1-Fam-Haus,Ringstr. 42,Chemnitz,9111,ca. 1995,118,Fernwaerme,13782 EUR
+L-1054,Sandra,König,sandra.koenig@t-online.de,+49 156 4098317,25.03.2025,OBI,Einfamilienhaus,Markus Lang,Kontaktiert,"12,000",EFH,Gartenstr. 172,München,80331,2012,"184,0",Heizöl,35420
+L-1055,Leon,Zimmermann,leon.zimmermann@gmail.com,+49 164 6110471,15.09.2024,Adwords,Single Family,Sandra Berger,Qualified,€5000,1-Fam-Haus,Lindenweg 103,Dachau,85221,1919,132,Gas-Brennwert,23470 EUR
+L-1056,Noah,Krüger,noah.krueger@t-online.de,+49 160 1732021,06.09.2024,facebook ads,Single Family,C. Roth,Qualifiziert,9 500,Doppelhaushaelfte,Hauptstr. 46,Dresden,1067,1982,237m²,Warmepumpe,12.111
+L-1057,Sabine,Winkler,sabine.winkler@gmail.com,01672196636,45788,google_ads,EFH,P. Keller,Qualifiziert,EUR 6.000,Einfamilienhaus,Gartenstr. 81,Frankfurt,60311,1905,121m²,GAS,24333
+L-1058,Martina,König, martina.koenig@web.de ,01538944989,01/22/2024,Empf.,Multi-Family,T. Vogel,Proposal Sent,"9,000",MFH,Am Anger 170,Nürnberg,90402,1935,389 m2,Nachtspeicherheizung,86.397
+L-1059,Markus,Maier,markus.maier@yahoo.de,+49 161 8311564,28/08/2024,Meta,Eigentümergem.,C. Roth,Proposal Sent,6000 EUR,Eigentumswohnung,Feldweg 47,Erfurt,99084,k.A.,103m²,WP,4975 EUR
+L-1060,Heike,Maier,heike.maier@t-online.de,0168-5014944,05.11.2024,Website,EFH,T. Vogel,Erstkontakt,EUR 9.000,1-Fam-Haus,Am Anger 167,Frankfurt,60311,1967,"114,0",Gas-Brennwert,18 365
+L-1061,Tim,Schmidt,tim.schmidt@gmail.com,+49 177 7034872,13.06.2025,FB,Einfamilienhaus,Sandra Berger,Erstkontakt,EUR 4.500,Doppelhaushälfte,Gartenstr. 143,Ingolstadt,85049,1955,232 qm,Öl,53.128
+L-1062,Christian,Lehmann,christian.lehmann@web.de,01515749981,2024-09-19,SEA,privat,Sandra Berger,Neu,ca. 15500,Reihenhaus,Feldweg 178,Erfurt,99084,1996,152m²,Fern-Wärme ,17.936
+L-1063,Ralf,Friedrich,ralf.friedrich@yahoo.de,0161 650 7291,13.04.2024,Web ,EFH,Markus Lang,Abschluss,6 500,1-Fam-Haus,Am Anger 117,Dresden,1067,1938,218m²,Strom (Nachtspeicher),"44,298"
+L-1064,Sophie,Schulze,sophie.schulze@gmx.de,01578619067,12.06.2025,Hausmesse ,Multi-Family,C. Roth,Qualifiziert,9000 EUR,MFH,Hauptstr. 50,Rosenheim,83022,ca. 1957,"584,0",Nachtspeicherheizung,123 925
+L-1065,Claudia,Richter,claudia.richter@outlook.de,0162 107 7014,05.10.2024,Meta,Single Family,P. Keller,Qual.,ca. 9500,Doppelhaushaelfte,Lindenweg  78,Stuttgart,70173,ca. 1955,"197,0",Gas-Brennwert,"34,180"
+L-1066,Noah,Krause,noah.krause@gmx.de,0177-6983977,17. 04. 2024,Empf. ,EFH,T. Vogel,Qualified,€5000,EFH,Hauptstr. 89,Stuttgart,70173,2018,240,Pellet,24.768
+L-1067,Stefan,Weber,stefan.weber@web.de,+49 166 4804284,18.08.2024,Web,Eigentümergem.,T. Vogel,Gewonnen,"6,500",Apartment,Talstraße 88,Regensburg,93047,1995,104 qm,Luft-Wärmepumpe,4 742
+L-1068,Hannah,Frank,hannah.frank@outlook.de,01512991007,18. Mai 2024,google_ads,EFH,Julia Winkler,Hold,6000 EUR,1-Fam-Haus,Talstraße 59,Chemnitz,9111,unbekannt,217m²,oel,46785
+L-1069,Sebastian,Hoffmann,sebastian.hoffmann@t-online.de,+49 166 8805717,13/03/2025,Hausmesse,Einfamilienhaus,T. Vogel,Gewonnen,7 500,1-Fam-Haus,Schulstraße 38,Dresden,1067,ca. 1960,240 qm,Öl,52 848
+L-1070,Philipp,Wagner,philipp.wagner@gmx.de,0167-3898840,06.09.2024,SEA,Einfamilienhaus,Sandra Berger,Wiedervorlage,6000 EUR,1-Fam-Haus,Goethestr. 163,Augsburg,86150,1925,170,Waermepumpe,10421
+L-1071,Karin,Mayer,karin.mayer@web.de,0157-6096175,04/26/2025,Empfehlung,privat,Markus Lang,Lost,0,1-Fam-Haus,Am Anger 80,Chemnitz,9111,18,181,Pellet,18444
+L-1072,Brigitte,Becker,brigitte.becker@web.de,-,16. 06. 2025,OBI,EFH,Sandra Berger,pausiert,€9000,1-Fam-Haus,Talstraße 25,Chemnitz,9111,18,171,Gas-Brennwert,31 378
+L-1073,Lena,Klein,Lena.Klein@gmail.com,+49 152 7889755,10.08.2024,Fair,Single Family,P. Keller,verloren,-,Single Family Home,Schulstraße 55,Dachau,85221,73,"150,0",Fernwärme,"18,735"
+L-1074,Ulrike,Schmid,ulrike.schmid@web.de,+49 158 4837490,22. März 2024,Instagram,EFH,P. Keller,Contacted,12.500 €,Single Family Home,Goethestr. 117,Stuttgart,70173,1981,177 m2,Nachtspeicherheizung,33.966
+L-1075,Susanne,Hofmann,susanne.hofmann@yahoo.de,+49 172 9458390,15.06.2025,GoogleAds,Einfamilienhaus,P. Keller,Qualifiziert,15000,Single Family Home,Am Anger 27,Würzburg,97070,1931,222 qm,FW,29 504
+L-1076,Florian,Richter,florian.richter@t-online.de,0178-5469791,22. 05. 2024,Meta,EFH,Sandra Berger,Erstkontakt,EUR 9.000,DHH,Schulstraße 13,Stuttgart,70173,ca. 1963,97,GAS,17208
+L-1077,Monika,Günther,monika.guenther@gmx.de,,"Jun 01, 2025",Empfehlung,WEG,C. Roth,Absage,,ETW,Marktplatz 62,Garmisch-Partenkirchen,82467,1931,71 qm,Pellet,"9,578"
+L-1078,Noah,Köhler,noah.koehler@web.de,01699284213,13. Januar 2025,Kooperation,privat,Julia Winkler,Closed Won,"8.000,00 €",Einfamilienhaus,Marktplatz 19,Starnberg,82319,1984,200,Gas-Brennwert,32220
+L-1079,Ben,Werner,ben.werner@yahoo.de,-,26/04/2024,Meta,Single Family,C. Roth,Angebot,12.000,1-Fam-Haus,Hauptstr. 172,Garmisch-Partenkirchen,82467,ca. 1920,221 m2, Gas,"42,786"
+L-1080,Laura,Hofmann,Laura.Hofmann@t-online.de,+49 174 7245744,45696,Google Ads,Wohnungseigentümergemeinschaft,Markus Lang,Angebot versendet,12500 EUR,Wohnung,Marktplatz 99,Starnberg,82319,1954,107 qm,WP,6420 EUR
+L-1081,Frank,Schröder,frank.schroeder@web.de,01789995714,"Jan 19, 2024",Web ,Multi-Family,Markus Lang,gewonnen,7 500,Multi Family,Schulstraße 147,Dachau,85221,66,"430,0",Oel,101566 EUR
+L-1082,Gabriele,Braun,gabriele.braun@t-online.de,01622641664,06.01.25,Instagram,Einfamilienhaus,Julia Winkler,pausiert,"4,500",Reihenhaus,Feldweg 172,Jena,7743,ca. 1987,154m²,Pelletheizung,18.788
+L-1083,Michael,Hartmann, michael.hartmann@yahoo.de ,01507964858,17/01/2025,Organic,privat,Markus Lang,Neu,4500,1-Fam-Haus,Sonnenallee 87,Chemnitz,9111,1905,151 qm,gas,31393 EUR
+L-1084,Stefan,Walter,stefan.walter@web.de,01769429419,"Jan 22, 2025", Weiterempfehlung,Multi-Family,P. Keller,Neu,€6000,Multi Family,Hauptstr. 64,München,80331,1949,478,GAS,82025 EUR
+L-1085,Christian,Schmidt,christian.schmidt@yahoo.de,01586447133,"Jun 08, 2024",SEA,Einfamilienhaus,T. Vogel,Kontaktiert,9000,Single Family Home,Am Anger 53,Garmisch-Partenkirchen,82467,1994,109,Fernwaerme,12.808
+L-1086,Hannah,Schulze,hannah.schulze@yahoo.de,0163 508 1621,"May 15, 2024",Hausmesse,privat,C. Roth,Qualifiziert,EUR 9.000,Single Family Home,Sonnenallee 63,Starnberg,82319,1957,141m²,Gas-Brennwert,23702
+L-1087,Tobias,Werner,tobias.werner@web.de,0164 209 4876,07/11/2024,Web,EFH,T. Vogel,Proposal Sent,7.500 €,Single Family Home,Schulstraße 66,Stuttgart,70173,1921,189m²,Strom (Nachtspeicher),42.525
+L-1088,Nicole,Schmid,nicole.schmid@gmail.com,01792081501,31. 07. 2024,42watt.de,EFH,P. Keller,Closed Won,6.500,Single Family Home,Gartenstr. 96,Ulm,89073,ca. 1964,228,k.A.,44 642
+L-1089,Anna,Krüger,Anna.Krueger@yahoo.de,+49 154 2263369,08. 12. 2024,SEA,Single Family,Markus Lang,Qual.,6 000,1-Fam-Haus,Mozartweg 163,Dresden,1067,1916,107m², Gasheizung,"20,426"
+L-1090,Maximilian,Fischer,n/a,0153 414 5567,2025-02-04, Meta,Einfamilienhaus,Markus Lang,Lost,0,RH,Lindenweg  127,Jena,7743,1918,"160,0",wärmepumpe,10640
+L-1001,Cornelia,Krause,cornelia.krause@yahoo.de,0150 649 1609,08.06.24,Hausmesse,EFH,T. Vogel,Abschluss,12500 EUR,1-Fam-Haus,Lindenweg 2,Ingolstadt,85049,1949,"192,0",gas,33446
+L-1500,Emilia,Wagner, emilia.wagner1@web.de ,01678589762,2025-03-14,-,privat,P. Keller,Qualified,ca. 9000,Single Family Home,Ringstr. 63,Ulm,89073,03,237,Fernwaerme,33441 EUR
+L-1501,Felix,Huber,felix.huber@outlook.de,01648259703,14. 07. 2024,Empfehlung,MFH,T. Vogel,Qualifiziert,EUR 12.500,MFH,Schulstraße 158,Starnberg,82319,ca. 1903,603,Gas,116078 EUR

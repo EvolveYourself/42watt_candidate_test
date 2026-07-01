@@ -1,0 +1,10 @@
+# Build artefacts and local state — never copy these into the image.
+target/
+dbt_packages/
+logs/
+*.duckdb
+*.duckdb.wal
+.git/
+.DS_Store
+.user.yml
+__pycache__/

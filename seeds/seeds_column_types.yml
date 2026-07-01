@@ -1,0 +1,49 @@
+version: 2
+
+seeds:
+  - name: zoho_crm_leads_export
+    config:
+      column_types:
+        "Lead Id": varchar
+        "First Name": varchar
+        "Last Name": varchar
+        "Email": varchar
+        "Phone": varchar
+        "Created Date": varchar
+        "Lead Source": varchar
+        "Segment": varchar
+        "Owner": varchar
+        "Deal Stage": varchar
+        "Estimated Value": varchar
+        "Building Type": varchar
+        "Street": varchar
+        "City": varchar
+        "PLZ": varchar
+        "Year Built": varchar
+        "Living Area (m2)": varchar
+        "Heating": varchar
+        "Annual Energy (kWh)": varchar
+  - name: properties_tracker_ops
+    config:
+      column_types:
+        "Objekt-Nr": varchar
+        "Kunde": varchar
+        "Adresse": varchar
+        "Baujahr": varchar
+        "Wohnfläche m2": varchar
+        "Heizung": varchar
+        "Verbrauch kWh/m2a": varchar
+        "Status": varchar
+        "Berater": varchar
+        "Letztes Update": varchar
+  - name: funding_tracker
+    config:
+      column_types:
+        "Antrag-ID": varchar
+        "Referenz": varchar
+        "Programm": varchar
+        "Beantragt": varchar
+        "Bewilligt": varchar
+        "Status": varchar
+        "Eingereicht am": varchar
+        "Entschieden am": varchar

@@ -1,0 +1,3 @@
+# dbt with the DuckDB adapter. DuckDB is an in-process warehouse, so there is no
+# separate database server to run — everything lives in one local file.
+dbt-duckdb>=1.9,<1.10

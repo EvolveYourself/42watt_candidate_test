@@ -1,0 +1,9 @@
+fortytwo_watt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # A single local DuckDB file in the project root. It is recreated by `dbt seed`,
+      # and is gitignored so it never ends up in what you send back.
+      path: "{{ env_var('DBT_DUCKDB_PATH', 'fortytwo_watt.duckdb') }}"
+      threads: 4

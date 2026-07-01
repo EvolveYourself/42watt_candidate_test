@@ -1,0 +1,8 @@
+Q4 - The one fix at the source would be standardise date entry across all three systems.
+Dates are entered in at least seven different formats: 
+08.06.24, 07.10.2024, 2025-03-14, 12/27/2024, 45683 (Excel serial), 
+20. 12. 2024 (with spaces), and Jan 31, 2024. This creates problems as 
+for example slash-format dates like 01/06/2025 are genuinely ambiguous — is that January 6 or June 1? 
+there is no way to know after the fact, and our pipeline has to guess.
+Therefore, enforce a single unambiguous format (ISO YYYY-MM-DD or German DD.MM.YYYY — pick one) 
+will make this entire class of error disappears.

@@ -1,0 +1,30 @@
+name: 'fortytwo_watt'
+version: '1.0.0'
+config-version: 2
+
+# This profile is defined in profiles.yml (kept in the project root for convenience).
+profile: 'fortytwo_watt'
+
+# Keep things local and quiet: no anonymous usage telemetry.
+flags:
+  send_anonymous_usage_stats: false
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Sensible defaults. Feel free to change materializations as you see fit.
+models:
+  fortytwo_watt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,63 @@
+Objekt-Nr,Kunde,Adresse,Baujahr,Wohnfläche m2,Heizung,Verbrauch kWh/m2a,Status,Berater,Letztes Update
+OBJ-2001,Markus Hoffmann,"Am Anger 14, 97070 Würzburg",1921,155,Wärmepumpe,"33,0",completed,Sandra Berger,04.05.2025
+OBJ-2002,Leon König,"Goethestr. 19, 85221 Dachau",1977,195,Fernwaerme,"127,8",Abgeschlossen,Julia Winkler,28/02/2026
+OBJ-2003,Philipp Roth,"Industriestraße 165, 04103 Leipzig",1978,137,Heizöl,228,aktiv,P. Keller,02.12.2025
+OBJ-2004,"Wagner, Emilia","Hauptstr. 59, 89073 Ulm",1903,"237,0",Fernwärme,"141,1",aktiv,P. Keller,10.08.25
+OBJ-2005,"Jung, Christian","Birkenweg 14, 85049 Ingolstadt",1903,313,WP,9999,In Bearbeitung,Markus Lang,24.02.2025
+OBJ-2006,Ulrike Schulze,"Feldweg 54, 60311 Frankfurt",1936,164 m2,Nachtspeicherheizung,204,completed,P. Keller,02.09.24
+OBJ-2007,Felix Huber,"Goethestr. 72, 82319 Starnberg",1903,603 qm,Gas-Brennwert ,"192,5",Active,T. Vogel,11. 08. 2024
+OBJ-2008,"Maier, Ralf","Kirchgasse 8, 93047 Regensburg",2004,343,Gas-Brennwert,148,fertig,Markus Lang,09.05.2025
+OBJ-2009,Dominik Friedrich,"Wiesenweg 43, 85354 Freising",1902,0,Gasheizung,"194,5",laufend,T. Vogel,17.12.2024
+OBJ-2010,Ben Hartmann,"Ringstr. 10, 04103 Leipzig",1966,156,GAS,162,aktiv,P. Keller,2025-04-04
+OBJ-2011,Hausverwaltung Sonnenhof GmbH,"Sonnenallee 155, 90402 Nürnberg",1916,"61,0",GAS,199,In Bearbeitung,Julia Winkler,12/24/2025
+OBJ-2012,Sebastian Walter,"Schulstraße 61, 85354 Freising",1973,"208,0",Öl-Zentral,"211,7",completed,C. Roth,31.05.2025
+OBJ-2013,Gabriele Lehmann,"Industriestraße 71, 89073 Ulm",1901,156 m2,Fern-Wärme,149,laufend,C. Roth,14/06/2024
+OBJ-2014,"Schwarz, Lukas","Hauptstr. 62, 07743 Jena",1995,191 qm, Luft-Wärmepumpe,"46,8",In Bearbeitung,Julia Winkler,01/15/2025
+OBJ-2015,Ulrike Winkler,"Ringstr. 26, 85354 Freising",1982,"111,0",Öl-Zentral,"207,4",In Bearbeitung,C. Roth,05.02.2025
+OBJ-2016,Anna Kaiser,"Goethestr. 129, 85354 Freising",1956,218,Gas-Brennwert,173,pausiert,T. Vogel,"Nov 09, 2024"
+OBJ-2017,"Schulz, Frank","Am Anger 30, 82467 Garmisch-Partenkirchen",1962,"175,0",Fernwärme,"128,2",Active,Markus Lang,"Oct 22, 2024"
+OBJ-2018,"Fuchs, Renate","Bahnhofstraße 24, 01067 Dresden",1953,221 qm,WP,"59,4",In Bearbeitung,Markus Lang,45416
+OBJ-2019,Julia Koch,"Marktplatz 120, 09111 Chemnitz",1952,136 m2,GAS,"182,1",In Bearbeitung,T. Vogel,13. Dezember 2024
+OBJ-2020,Ulrike Lange,"Kirchgasse 57, 60311 Frankfurt",1986,95 m2,Gasheizung,150,In Bearbeitung,Markus Lang,03/04/2025
+OBJ-2021,"Hahn, Philipp","Industriestraße 46, 93047 Regensburg",1988,"193,0",Gasheizung,"160,0",Active,Markus Lang,27.01.2025
+OBJ-2022,"Frank, Stefan","Gartenstr. 156, 09111 Chemnitz",1928,129 qm,Wärmepumpe,"64,0",laufend,Sandra Berger,10. April 2024
+OBJ-2023,Monika Zimmermann,"Industriestraße 157, 86150 Augsburg",1963,108 qm,Fernwärme,126,aktiv,Markus Lang,2. März 2025
+OBJ-2024,"Scholz, Ulrike","Bahnhofstraße 15, 80331 München",1958,171,oel,218,laufend,C. Roth,05/05/2024
+OBJ-2025,"Krüger, Emilia","Schulstraße 103, 82319 Starnberg",1957,122 qm,Erdgas,"179,5",laufend,T. Vogel,2025-06-29
+OBJ-2026,Alexander Fuchs,"Talstraße 78, 85221 Dachau",1996,"76,0",Gas,"155,3",aktiv,Julia Winkler,"Sep 10, 2025"
+OBJ-2027,"Schulze, Tobias","Am Anger 162, 70173 Stuttgart",1995,437,Fernwärme,"117,7",Active,P. Keller,30.09.2024
+OBJ-2028,"Wolf, Oliver","Lindenweg 149, 09111 Chemnitz",1912,105 qm,FW,"149,7",In Bearbeitung,C. Roth,18/08/2024
+OBJ-2029,Emilia Braun,"Bahnhofstraße 103, 82467 Garmisch-Partenkirchen",1948,143 qm,Warmepumpe,62,aktiv,P. Keller,1. Januar 2026
+OBJ-2030,Florian Vogel,"Sonnenallee 53, 99084 Erfurt",1931,189,WP,"61,3",laufend,C. Roth,01/07/2025
+OBJ-2031,"Fischer, Heike","Schulstraße 94, 85049 Ingolstadt",1926,114 m2,Fern-Wärme ,147,aktiv,P. Keller,23.07.2025
+OBJ-2032,Anna Meyer,"Goethestr. 3, 83022 Rosenheim",1908,220,WP,72,completed,Sandra Berger,25.09.24
+OBJ-2033,"Koch, Maximilian","Kirchgasse 157, 89073 Ulm",1911,"259,0",Pellet,146,Active,Sandra Berger,04/06/2024
+OBJ-2034,Martina Schmidt,"Bergstraße 155, 99084 Erfurt",1921,225 qm,gas,199,On Hold,Markus Lang,29.11.2024
+OBJ-2035,"Wolf, Michael","Kirchgasse 10, 82319 Starnberg",2001,"170,0",Fern-Wärme,"120,3",Active,Julia Winkler,03/01/2026
+OBJ-2036,"Herrmann, Christian","Goethestr. 129, 70173 Stuttgart",1992,230,Heizöl,213,laufend,P. Keller,2024-06-19
+OBJ-2037,"Schneider, Susanne","Lindenweg 11, 07743 Jena",1983,181 m2,gas,"167,1",laufend,Sandra Berger,2025-05-15
+OBJ-2038,"Schröder, Monika","Lindenweg 161, 09111 Chemnitz",1995,118 m2,FW,117,laufend,Julia Winkler,1. Februar 2026
+OBJ-2039,"Zimmermann, Leon","Schulstraße 6, 85221 Dachau",1919,132 m2,Gasheizung,"177,8",aktiv,Sandra Berger,2024-12-13
+OBJ-2040,"Krüger, Noah","Am Anger 99, 01067 Dresden",1982,237, WP,"51,1",In Bearbeitung,C. Roth,25. Dezember 2024
+OBJ-2041,Sabine Winkler,"Schulstraße 26, 60311 Frankfurt",1905,121,Gas-Brennwert,"201,1",Active,P. Keller,04. 09. 2025
+OBJ-2042,Martina König,"Kirchgasse 133, 90402 Nürnberg",1935,389,Nachtspeicherheizung,"222,1",Active,T. Vogel,45494
+OBJ-2043,Markus Maier,"Ringstr. 111, 99084 Erfurt",1979,103,WP,48,laufend,C. Roth,19.07.25
+OBJ-2044,Ralf Friedrich,"Sonnenallee 158, 01067 Dresden",1938,218 m2,Nachtspeicherheizung,203,In Bearbeitung,Markus Lang,45754
+OBJ-2045,Sophie Schulze,"Kirchgasse 148, 83022 Rosenheim",1957,584 qm,Nachtspeicherheizung,"212,2",laufend,C. Roth,28.11.25
+OBJ-2046,"Richter, Claudia","Schulstraße 102, 70173 Stuttgart",1955,"197,0",Erdgas,"173,5",Active,P. Keller,2024-11-27
+OBJ-2047,Noah Krause,"Sonnenallee 97, 70173 Stuttgart",2018,240,Pellets,"103,2",laufend,T. Vogel,20. Mai 2024
+OBJ-2048,Stefan Weber,"Sonnenallee 61, 93047 Regensburg",1995,104,Luft-Wärmepumpe,"45,6",aktiv,T. Vogel,30.01.2025
+OBJ-2049,Hannah Frank,"Bergstraße 39, 09111 Chemnitz",1971,217,Oel,"215,6",On Hold,Julia Winkler,04.10.2024
+OBJ-2050,"Hoffmann, Sebastian","Marktplatz 29, 01067 Dresden",1960,"240,0",oel,"220,2",aktiv,T. Vogel,13.10.25
+OBJ-2051,"Becker, Brigitte","Wiesenweg 160, 09111 Chemnitz",1918,171 m2,Gas,184,pausiert,Sandra Berger,"Mar 10, 2026"
+OBJ-2052,"Hofmann, Susanne","Wiesenweg 73, 97070 Würzburg",1931,222 qm,Fernwärme,"132,9",aktiv,P. Keller,28.02.2026
+OBJ-2053,"Köhler, Noah","Am Anger 13, 82319 Starnberg",1984,200 m2,GAS,"161,1",abgeschlossen,Julia Winkler,12.03.2025
+OBJ-2054,"Werner, Ben","Birkenweg 13, 82467 Garmisch-Partenkirchen",1920,221 qm,Erdgas,"193,6",aktiv,C. Roth,2024-09-19
+OBJ-2055,Laura Hofmann,"Hauptstr. 179, 82319 Starnberg",1954,107,Waermepumpe,"60,0",laufend,Markus Lang,45943
+OBJ-2056,Frank Schröder,"Marktplatz 93, 85221 Dachau",1966,"430,0",oel ,"236,2",completed,Markus Lang,29.07.2024
+OBJ-2057,Hannah Schulze,"Mozartweg 146, 82319 Starnberg",1957,141,Gasheizung ,"168,1",Active,C. Roth,"Jun 13, 2024"
+OBJ-2058,"Werner, Tobias","Talstraße 98, 70173 Stuttgart",1921,189,Nachtspeicherheizung,"225,0",aktiv,T. Vogel,21.04.25
+OBJ-2059,Nicole Schmid,"Gartenstr. 7, 89073 Ulm",1964,228 m2,Strom (Nachtspeicher),"195,8",fertig,P. Keller,45670
+OBJ-2060,Anna Krüger,"Birkenweg 100, 01067 Dresden",1916,107,Erdgas,"190,9",In Bearbeitung,Markus Lang,13/02/2025
+OBJ-9001,Philipp Roth,"Industriestraße 165, 04103 Leipzig",1978,137,Heizöl,228,aktiv,P. Keller,02.12.2025
+OBJ-9002,"Neumann, Erik","Seestraße 12, 82319 Starnberg",1972,165,Gas,158,aktiv,Markus Lang,11.09.2024

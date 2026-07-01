@@ -1,0 +1,16 @@
+# dbt build artefacts and local warehouse state.
+target/
+dbt_packages/
+logs/
+*.duckdb
+*.duckdb.wal
+
+# dbt local user file (telemetry id).
+.user.yml
+
+
+# OS / editor noise.
+.DS_Store
+__pycache__/
+.venv/
+dbt_internal_packages/

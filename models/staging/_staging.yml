@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_zoho_crm_leads
+    description: >
+      Staging layer for the Zoho CRM leads export. Renames German columns,
+      normalises free-text fields (lead source, deal stage, heating, building type),
+      parses numbers and dates, and cleans phone/email.
+
+  - name: stg_funding_tracker
+    description: >
+      Staging layer for the funding applications spreadsheet. Normalises programme
+      family and funding status, parses currency amounts and dates.
+
+  - name: stg_properties_tracker
+    description: >
+      Staging layer for the properties/operations tracker. Normalises heating type
+      and project status, parses area and energy consumption.

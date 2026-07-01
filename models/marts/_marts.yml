@@ -1,0 +1,23 @@
+version: 2
+
+models:
+
+
+  - name: marts_q1_sales_pipelines
+    description: >
+      Unified Q1 sales pipeline analysis. Combines overall funnel KPIs,
+      performance by lead source, and distribution by deal stage into a
+      single table with a metric_type column to distinguish sections.
+
+  - name: marts_q2_energy_by_heating
+    description: >
+      Q2 energy benchmark by heating type. One row per heating category showing
+      average and median kWh/m²·a, the gap to the 42 kWh target, average year
+      built, and the share of the building portfolio.
+
+  - name: marts_q3_funding_summary
+    description: >
+      Q3 funding KPIs. Single-row summary of all funding applications — counts
+      by status, approval rates (overall and of decided), total approved EUR,
+      and median/average decision time in days.
+

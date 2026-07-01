@@ -1,0 +1,63 @@
+version: 2
+
+models:
+  - name: int_crm_leads
+    description: >
+      Deduplicated CRM leads — one row per real customer. Duplicates are identified
+      by (first_name, last_name, phone_digits) and only the first lead_id is kept.
+      This is the single source of truth for lead counts and conversion metrics.
+    columns:
+      - name: lead_id
+        description: Primary key. Unique after deduplication.
+      - name: customer_name
+        description: Concatenation of first and last name, trimmed.
+      - name: lead_source
+        description: "Normalised acquisition channel: Paid Search, Paid Social, Referral, Trade Fair, Partner, Web/Organic, or Unknown."
+      - name: deal_stage
+        description: "Normalised pipeline stage: New, Qualified, Proposal, Won, Lost, On Hold, or Unknown."
+      - name: is_won
+        description: Boolean — true when deal_stage = 'Won'.
+      - name: is_lost
+        description: Boolean — true when deal_stage = 'Lost'.
+      - name: is_open
+        description: Boolean — true for stages that are neither Won nor Lost.
+      - name: estimated_value_eur
+        description: Deal value in EUR. Null when the raw value was negative or unparseable.
+      - name: heating_reported
+        description: "Normalised heating system: Heat Pump, Gas, Oil, Night Storage, District Heating, Pellets/Wood, Other, or Unknown."
+      - name: building_type
+        description: "Normalised building category: EFH, MFH, DHH, RH, Apartment/Condo, or Other/Unknown."
+      - name: plz
+        description: German postcode, zero-padded to 5 digits.
+
+  - name: int_funding_tracker
+    description: >
+      Deduplicated funding applications. Removes exact-duplicate rows and adds
+      decision_days (time from submission to decision).
+    columns:
+      - name: application_id
+        description: Primary key. Unique after deduplication.
+      - name: programme_family
+        description: "Normalised funding programme: KfW, BAFA, iSFP / Energieberatung, Heizungsförderung, BEG (unspecified), or Other/Unspecified."
+      - name: funding_status
+        description: "Normalised outcome: Approved, Rejected, Pending, or Unknown."
+      - name: amount_requested_eur
+        description: Amount applied for, in EUR.
+      - name: amount_approved_eur
+        description: Amount granted (only meaningful when status is Approved).
+      - name: decision_days
+        description: Days between submitted_date and decided_date.
+
+  - name: int_properties_tracker
+    description: >
+      Deduplicated properties/buildings. Removes duplicates and caps unreasonable
+      energy consumption values at null.
+    columns:
+      - name: objekt_nr
+        description: Primary key — property identifier.
+      - name: heating
+        description: "Normalised heating type (same domain as int_crm_leads.heating_reported)."
+      - name: consumption_kwh_m2a
+        description: Annual energy consumption per m². Null if raw value exceeded 1000.
+      - name: project_status
+        description: "Normalised status: Completed, In Progress, On Hold, or Unknown."
